@@ -1,0 +1,22 @@
+{
+  "name": "allegedlyskilled",
+  "owner": { "name": "allegedlyskilled" },
+  "description": "Claude Code plugins and skills from the allegedlyskilled org",
+  "plugins": [
+    {
+      "name": "gitsight",
+      "source": { "source": "github", "repo": "allegedlyskilled/gitsight" },
+      "description": "Git source control: /git pane with repos, changes, diff and graph, plus a branch band above the prompt"
+    },
+    {
+      "name": "seo-ultra",
+      "source": { "source": "github", "repo": "allegedlyskilled/seo-ultra" },
+      "description": "Makes what you build findable: writes search decisions to SEO.md, then checks the HTML as actually served"
+    },
+    {
+      "name": "human-style",
+      "source": { "source": "github", "repo": "allegedlyskilled/human-style" },
+      "description": "Makes commits, PRs, code, comments and docs written with a coding agent read like the repository owner's own work"
+    }
+  ]
+}
