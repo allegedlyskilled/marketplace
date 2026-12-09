@@ -9,6 +9,11 @@
       "description": "Git inside Claude Code: a /git pane for changes, history, branches and pull requests, rules on what Claude may do in each repo, and save points before every prompt you can review and roll back"
     },
     {
+      "name": "threads",
+      "source": { "source": "github", "repo": "allegedlyskilled/threads" },
+      "description": "Keeps the main chat free: each piece of work goes to a background thread, and a /threads pane shows what is working, idle and resolved"
+    },
+    {
       "name": "seo-ultra",
       "source": { "source": "github", "repo": "allegedlyskilled/seo-ultra" },
       "description": "Makes what you build findable: writes search decisions to SEO.md, then checks the HTML as actually served"
