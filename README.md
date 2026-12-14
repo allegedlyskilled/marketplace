@@ -12,3 +12,4 @@ Claude Code plugins from the allegedlyskilled org.
 | [gitsight](https://github.com/allegedlyskilled/gitsight) | `/git` pane for changes, history, branches and pull requests, rules on what Claude may do, and save points you can roll back |
 | [seo-ultra](https://github.com/allegedlyskilled/seo-ultra) | Writes search decisions to SEO.md, then checks the HTML as actually served |
 | [human-style](https://github.com/allegedlyskilled/human-style) | Makes agent-written commits, PRs, code and docs read like the repo owner's own work |
+| [changelog](https://github.com/allegedlyskilled/changelog) | Keeps the changelog current without being asked, in whatever form the repo records changes |

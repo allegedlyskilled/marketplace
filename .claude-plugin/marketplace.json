@@ -17,6 +17,11 @@
       "name": "human-style",
       "source": { "source": "github", "repo": "allegedlyskilled/human-style" },
       "description": "Makes commits, PRs, code, comments and docs written with a coding agent read like the repository owner's own work"
+    },
+    {
+      "name": "changelog",
+      "source": { "source": "github", "repo": "allegedlyskilled/changelog" },
+      "description": "Keeps the changelog current on its own: writes each change where the repo records it, in plain language, and fills in releases an outdated changelog missed"
     }
   ]
 }
