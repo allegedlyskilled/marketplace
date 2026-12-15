@@ -27,6 +27,11 @@
       "name": "changelog",
       "source": { "source": "github", "repo": "allegedlyskilled/changelog" },
       "description": "Keeps the changelog current on its own: writes each change where the repo records it, in plain language, and fills in releases an outdated changelog missed"
+    },
+    {
+      "name": "research",
+      "source": { "source": "github", "repo": "allegedlyskilled/research" },
+      "description": "Publishes AI research to the allegedlyskilled research wiki, with the tool, model, prompt and sources of each report recorded"
     }
   ]
 }
