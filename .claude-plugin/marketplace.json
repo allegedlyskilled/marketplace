@@ -31,7 +31,7 @@
     {
       "name": "research",
       "source": { "source": "github", "repo": "allegedlyskilled/research" },
-      "description": "Publishes AI research to the allegedlyskilled research wiki, with the tool, model, prompt and sources of each report recorded"
+      "description": "Publishes AI research to a GitHub wiki through pull requests, with the tool, model, prompt and sources of each report recorded and checked"
     }
   ]
 }
