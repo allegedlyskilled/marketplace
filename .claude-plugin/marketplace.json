@@ -11,7 +11,7 @@
     {
       "name": "threads",
       "source": { "source": "github", "repo": "allegedlyskilled/threads" },
-      "description": "Keeps the main chat free: each piece of work goes to a background thread, and a /threads pane shows what is working, idle and resolved"
+      "description": "Keeps the main chat free: it hands longer work to background threads, and a /threads pane shows what is working, idle and resolved"
     },
     {
       "name": "seo-ultra",
